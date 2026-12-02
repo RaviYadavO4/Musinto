@@ -1,4 +1,3 @@
-// File: LanguageSelectionScreen.kt (Part 1 of 2)
 package com.dev.musinto.ui.screens
 
 import androidx.annotation.DrawableRes
@@ -108,9 +107,6 @@ fun LanguageSelectionScreen(
                     )
                 }
             }
-
-// --- PART 2 YAHAN SE ADD HOGA ---
-// File: LanguageSelectionScreen.kt (Part 2 of 2)
 
             Spacer(modifier = Modifier.height(16.dp))
 

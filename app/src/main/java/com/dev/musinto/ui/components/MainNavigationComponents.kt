@@ -1,4 +1,3 @@
-// File: MainNavigationComponents.kt
 package com.dev.musinto.ui.components
 
 import androidx.compose.foundation.background

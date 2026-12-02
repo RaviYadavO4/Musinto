@@ -1,4 +1,3 @@
-// File: AiMixScreen.kt (Part 1 of 2)
 package com.dev.musinto.ui.screens
 
 import androidx.compose.foundation.background
@@ -128,10 +127,6 @@ fun AiMixScreen(
                         .height(90.dp)
                 )
             }
-
-// --- PART 2 YAHAN SE ADD HOGA ---
-// File: AiMixScreen.kt (Part 2 of 2)
-
             // 4. Selectable Vibe Chips
             item {
                 Spacer(modifier = Modifier.height(18.dp))

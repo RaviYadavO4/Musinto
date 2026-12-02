@@ -1,4 +1,3 @@
-// File: ProfileScreen.kt (Part 1 of 2)
 package com.dev.musinto.ui.screens
 
 import androidx.compose.foundation.background
@@ -152,9 +151,6 @@ fun ProfileScreen(
                 }
                 Spacer(modifier = Modifier.height(24.dp))
             }
-
-// --- PART 2 YAHAN SE ADD HOGA ---
-// File: ProfileScreen.kt (Part 2 of 2)
 
             // 4. Settings List
             item {

@@ -1,4 +1,3 @@
-// File: MainActivity.kt
 package com.dev.musinto
 
 import android.os.Bundle

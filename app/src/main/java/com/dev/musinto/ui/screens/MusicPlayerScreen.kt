@@ -1,4 +1,3 @@
-// File: MusicPlayerScreen.kt (Updated Part 1 of 2)
 package com.dev.musinto.ui.screens
 
 import androidx.compose.foundation.background
@@ -156,10 +155,6 @@ fun MusicPlayerScreen(
                     }
                 }
             }
-
-// --- PART 2 YAHAN SE ADD HOGA ---
-// File: MusicPlayerScreen.kt (Updated Part 2 of 2)
-
             Spacer(modifier = Modifier.height(24.dp))
 
             // 3. Song Title, Artist & Action Icons

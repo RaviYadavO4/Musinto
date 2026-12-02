@@ -1,4 +1,3 @@
-// File: LoginEmailScreen.kt
 package com.dev.musinto.ui.screens
 
 import androidx.compose.foundation.BorderStroke

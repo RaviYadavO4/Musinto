@@ -1,4 +1,3 @@
-// File: MusintoPreferences.kt
 package com.dev.musinto.data
 
 import android.content.Context

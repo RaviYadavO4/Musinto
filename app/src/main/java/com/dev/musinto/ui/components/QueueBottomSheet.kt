@@ -1,4 +1,3 @@
-// File: QueueBottomSheet.kt
 package com.dev.musinto.ui.components
 
 import androidx.compose.foundation.background

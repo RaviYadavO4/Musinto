@@ -1,4 +1,3 @@
-// File: SearchScreen.kt (Part 1 of 2)
 package com.dev.musinto.ui.screens
 
 import androidx.compose.foundation.background
@@ -126,10 +125,6 @@ fun SearchScreen(
                         .padding(horizontal = 20.dp)
                 )
             }
-
-// --- PART 2 YAHAN SE ADD HOGA ---
-// File: SearchScreen.kt (Part 2 of 2)
-
             // 3. Live Results OR Discovery Content
             if (searchQuery.isNotEmpty()) {
                 item {

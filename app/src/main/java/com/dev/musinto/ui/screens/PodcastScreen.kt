@@ -1,4 +1,3 @@
-// File: PodcastScreen.kt (Part 1 of 2)
 package com.dev.musinto.ui.screens
 
 import androidx.compose.foundation.background
@@ -127,9 +126,6 @@ fun PodcastScreen(
                     }
                 )
             }
-
-// --- PART 2 YAHAN SE ADD HOGA ---
-// File: PodcastScreen.kt (Part 2 of 2)
 
             // 4. Top Shows Horizontal Row
             item {

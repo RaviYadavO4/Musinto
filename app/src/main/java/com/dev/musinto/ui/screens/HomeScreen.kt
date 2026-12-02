@@ -1,4 +1,3 @@
-// File: HomeScreen.kt (Part 1 of 2)
 package com.dev.musinto.ui.screens
 
 import androidx.compose.foundation.background
@@ -198,10 +197,6 @@ fun HomeScreen(
                     }
                 }
             }
-
-// --- PART 2 YAHAN SE ADD HOGA ---
-// File: HomeScreen.kt (Part 2 of 2)
-
             // 4. Trending Now Section
             item {
                 Spacer(modifier = Modifier.height(26.dp))

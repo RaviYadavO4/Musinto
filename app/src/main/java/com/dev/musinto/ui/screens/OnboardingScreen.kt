@@ -1,4 +1,3 @@
-// File: OnboardingScreen.kt
 package com.dev.musinto.ui.screens
 
 import androidx.compose.foundation.Image

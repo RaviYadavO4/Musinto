@@ -1,4 +1,3 @@
-// File: MusintoApp.kt (Updated Part 1 of 2)
 package com.dev.musinto
 
 import androidx.compose.foundation.layout.Box
@@ -103,10 +102,6 @@ fun MusintoApp(
             darkTheme = isDarkTheme,
             onFinishSetup = { currentScreen = AppScreen.MAIN_APP }
         )
-
-// --- PART 2 YAHAN SE ADD HOGA ---
-// File: MusintoApp.kt (Updated Part 2 of 2)
-
         AppScreen.MAIN_APP -> {
             if (isFullPlayerOpen) {
                 MusicPlayerScreen(

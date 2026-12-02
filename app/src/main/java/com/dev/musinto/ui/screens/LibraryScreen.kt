@@ -1,4 +1,3 @@
-// File: LibraryScreen.kt (Part 1 of 2)
 package com.dev.musinto.ui.screens
 
 import androidx.compose.foundation.background
@@ -117,10 +116,6 @@ fun LibraryScreen(
                 }
                 Spacer(modifier = Modifier.height(22.dp))
             }
-
-// --- PART 2 YAHAN SE ADD HOGA ---
-// File: LibraryScreen.kt (Part 2 of 2)
-
             // 3. Liked Songs Highlight Banner
             item {
                 Box(
